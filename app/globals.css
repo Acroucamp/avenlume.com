@@ -919,3 +919,43 @@ svg {
 .prose th {
   background: #f1f4f9;
 }
+
+/* Sophos Site-in-a-Box embed */
+.siab-frame {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.siab-frame iframe {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 4500px;
+  border: 0;
+}
+@media (max-width: 900px) {
+  .siab-frame iframe { height: 5600px; }
+}
+
+/* Sophos MSP Partner badge */
+.solutions-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.partner-badge {
+  width: 200px;
+  height: 200px;
+  flex: 0 0 auto;
+}
+@media (max-width: 640px) {
+  .partner-badge { width: 120px; height: 120px; }
+}
+.trust-badge img {
+  width: 60px;
+  height: 60px;
+  display: block;
+}

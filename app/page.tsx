@@ -347,6 +347,9 @@ export default function Home() {
                   {t}
                 </li>
               ))}
+                <li className="trust-badge">
+              <img src="/sophos-msp-partner-sm.png" width={70} height={70} alt="Sophos MSP Partner" />
+              </li>
             </ul>
           </div>
         </div>

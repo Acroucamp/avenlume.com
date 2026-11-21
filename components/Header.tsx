@@ -11,6 +11,7 @@ const links = [
   { href: "/#plans", label: "Plans" },
   { href: "/#how", label: "How it works" },
   { href: "/#about", label: "About" },
+  { href: "/solutions", label: "Sophos solutions" },
 ];
 
 export default function Header() {
