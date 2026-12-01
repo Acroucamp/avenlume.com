@@ -111,9 +111,64 @@ const faqs = [
   },
 ];
 
+// Structured data so search engines understand the business, its services and the FAQ.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": `${site.url}/#business`,
+      name: site.name,
+      legalName: site.legalName,
+      url: site.url,
+      logo: `${site.url}/avenlume-logo.svg`,
+      image: `${site.url}/opengraph-image`,
+      description: site.description,
+      email: site.email,
+      telephone: site.phoneHref,
+      areaServed: { "@type": "Country", name: "South Africa" },
+      knowsAbout: [
+        "Managed cybersecurity",
+        "Managed detection and response (MDR)",
+        "Endpoint detection and response (EDR)",
+        "Ransomware protection",
+        "POPIA",
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Managed security services",
+        itemListElement: services.map((sv) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: sv.title, description: sv.body },
+        })),
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      url: site.url,
+      name: site.name,
+      inLanguage: "en-ZA",
+      publisher: { "@id": `${site.url}/#business` },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+  ],
+};
+
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
       {/* HERO */}
       <section className="hero">
         <div className="container hero-grid">
@@ -231,8 +286,8 @@ export default function Home() {
       <section id="services" className="section" style={{ paddingTop: 64 }}>
         <div className="container">
           <div className="section-head">
-            <p className="eyebrow">What you get</p>
-            <h2>Managed detection and response, powered by Cynet.</h2>
+            <p className="eyebrow">Our managed security services</p>
+            <h2>Managed detection and response (MDR) for South African businesses, powered by Cynet.</h2>
           </div>
           <div className="cards">
             {services.map(({ Icon, title, body }) => (
@@ -272,7 +327,7 @@ export default function Home() {
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">Plans</p>
-            <h2>Simple plans, priced per device.</h2>
+            <h2>Managed security plans, priced per device.</h2>
             <p className="lead">
               You pay a monthly fee for each PC, laptop and server we protect. No hardware to buy.
             </p>
@@ -308,7 +363,7 @@ export default function Home() {
         <div className="container split">
           <div className="section-head" style={{ marginBottom: 0 }}>
             <p className="eyebrow">Who we help</p>
-            <h2>Built for businesses without a security team.</h2>
+            <h2>Cybersecurity for businesses without a security team.</h2>
           </div>
           <ul className="chips">
             {sectors.map((s) => (

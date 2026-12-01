@@ -15,7 +15,7 @@ export const site = {
   // vatStatus: "Not VAT-registered",
   tagline: "Managed cybersecurity for South African businesses.",
   description:
-    "Avenlume protects South African businesses from ransomware and cyber attacks with 24/7 managed detection and response, powered by Cynet.",
+    "Managed cybersecurity for South African businesses: 24/7 ransomware protection, managed detection and response (MDR) and a security operations centre, powered by Cynet.",
 };
 
 export type Plan = {
