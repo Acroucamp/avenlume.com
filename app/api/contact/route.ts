@@ -58,7 +58,7 @@ export async function POST(req: Request) {
     `Business: ${company || "-"}`,
     `Email: ${email}`,
     `Phone: ${phone || "-"}`,
-    `Office size: ${size || "-"}`,
+    `Devices: ${size || "-"}`,
     "",
     "Message:",
     message || "-",
@@ -81,7 +81,7 @@ export async function POST(req: Request) {
       from,
       to: [to],
       reply_to: email,
-      subject: `New network check request – ${company || name}`,
+      subject: `New security check-up request – ${company || name}`,
       text: lines.join("\n"),
       html: `<pre style="font-family:system-ui,sans-serif;font-size:15px;white-space:pre-wrap">${escapeHtml(
         lines.join("\n"),

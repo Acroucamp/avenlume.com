@@ -6,7 +6,7 @@
 
 These terms apply to your use of avenlume.com ("the site"), which is owned and operated by Avenlume (Pty) Ltd ("Avenlume", "we", "us"). By using the site, you agree to these terms. If you don't agree, please don't use the site.
 
-These terms cover the website only. Our managed IT, network and security services are provided under a separate written agreement, which takes priority over anything on the site.
+These terms cover the website only. Our managed cybersecurity services are provided under a separate written agreement, which takes priority over anything on the site.
 
 ## 2. Company information
 
@@ -33,7 +33,7 @@ You may use the site to learn about our services and to contact us. You agree no
 
 ## 4. Intellectual property
 
-The site's content, including text, graphics, logos and design, belongs to Avenlume or is used under licence. Product names such as Sophos are the trademarks of their owners. You may view and print pages for your own information, but may not reproduce, modify or distribute them without our written permission.
+The site's content, including text, graphics, logos and design, belongs to Avenlume or is used under licence. Product names such as Cynet are the trademarks of their owners. You may view and print pages for your own information, but may not reproduce, modify or distribute them without our written permission.
 
 ## 5. Information on the site
 

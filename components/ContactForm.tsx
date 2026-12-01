@@ -40,7 +40,7 @@ export default function ContactForm() {
   const sending = status.kind === "sending";
 
   return (
-    <form className="form" onSubmit={onSubmit} aria-label="Book a free network check" noValidate={false}>
+    <form className="form" onSubmit={onSubmit} aria-label="Book a free security check-up" noValidate={false}>
       <div className="form-row">
         <div className="field">
           <label htmlFor="f-name">Your name</label>
@@ -62,16 +62,16 @@ export default function ContactForm() {
         </div>
       </div>
       <div className="field">
-        <label htmlFor="f-size">How many people work in your office?</label>
-        <select id="f-size" name="size" defaultValue="6–15">
-          <option>1–5</option>
-          <option>6–15</option>
-          <option>16–30</option>
-          <option>More than 30</option>
+        <label htmlFor="f-size">How many PCs, laptops and servers do you have?</label>
+        <select id="f-size" name="size" defaultValue="11–50">
+          <option>1–10</option>
+          <option>11–50</option>
+          <option>51–200</option>
+          <option>More than 200</option>
         </select>
       </div>
       <div className="field">
-        <label htmlFor="f-msg">What&apos;s not working right now? (optional)</label>
+        <label htmlFor="f-msg">What concerns you most about your security? (optional)</label>
         <textarea id="f-msg" name="message" rows={4} maxLength={3000} />
       </div>
 

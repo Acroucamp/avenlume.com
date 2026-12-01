@@ -4,19 +4,19 @@
 
 ## 1. Who we are
 
-Avenlume (Pty) Ltd (registration number 2025/689594/07) is a South African company providing managed IT, network and security services. We operate the website avenlume.com ("the site"). In this policy, "we", "us" and "our" mean Avenlume.
+Avenlume (Pty) Ltd (registration number 2025/689594/07) is a South African company providing managed cybersecurity services. We operate the website avenlume.com ("the site"). In this policy, "we", "us" and "our" mean Avenlume.
 
 This policy explains what personal information we collect, why we collect it, and your rights under the Protection of Personal Information Act 4 of 2013 (POPIA). For personal information we collect directly, we are the **responsible party**.
 
-When we manage networks, firewalls or devices for clients, we may process their staff's or customers' information on the client's behalf, as an **operator**. In that case the client's own privacy policy applies, and our role is governed by our contract with them.
+When we protect and monitor devices and servers for clients, we may process their staff's or customers' information on the client's behalf, as an **operator**. In that case the client's own privacy policy applies, and our role is governed by our contract with them.
 
 ## 2. What we collect
 
 **Information you give us:**
 
-- **Contact form:** your name, business name, email address, phone number, the size of your office and anything you write in your message.
+- **Contact form:** your name, business name, email address, phone number, the number of devices you have and anything you write in your message.
 - **Email, phone or WhatsApp:** whatever you choose to share when you contact us.
-- **Clients:** billing contact details, company registration and VAT numbers, and the technical information needed to deliver our services (for example network configurations and device lists).
+- **Clients:** billing contact details, company registration and VAT numbers, and the technical information needed to deliver our services (for example device lists, security alerts and incident records).
 
 **Information collected automatically:**
 
@@ -43,7 +43,7 @@ We share personal information only with service providers who help us run the bu
 - **Email delivery for the contact form:** Resend
 - **Email and productivity:** Microsoft 365
 - **Accounting and invoicing:** Sage
-- **Security vendors and distributors:** for example Sophos and its distributors, where needed to license and support products installed for clients
+- **Security vendors and distributors:** for example Cynet and its distributors, and the security operations centre that monitors client devices, where needed to license, run and support the services we provide
 - **Professional advisers:** our accountant and attorney, under confidentiality obligations
 
 We also disclose information where the law requires it, for example to SARS.

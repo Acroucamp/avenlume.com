@@ -6,109 +6,108 @@ import {
   Lock,
   Mail,
   Monitor,
+  Moon,
   Phone,
-  Pin,
   Plus,
   Pulse,
-  Refresh,
+  Report,
   Shield,
   ShieldPlain,
-  Wifi,
 } from "@/components/Icons";
 import { planFootnote, plans, site } from "@/lib/site";
 
 const problems = [
   {
-    title: "“The Wi-Fi keeps dropping.”",
-    body: "Card machines time out, calls break up, and someone ends up restarting the router again, especially after load-shedding.",
+    title: "“Attacks happen while we sleep.”",
+    body: "Ransomware usually runs at night or over weekends, when nobody is watching the alerts.",
   },
   {
-    title: "“We don't have an IT person.”",
-    body: "When something breaks there's no one to call, and nobody knows who set the network up or what the passwords are.",
+    title: "“Our IT team is already stretched.”",
+    body: "Your IT people keep the business running. They don't have time to investigate every security alert.",
   },
   {
-    title: "“Are we actually protected?”",
-    body: "Ransomware and phishing hit small businesses hardest, and POPIA makes you responsible for your clients' data.",
+    title: "“Could we prove we're protected?”",
+    body: "One incident can stop orders and deliveries. POPIA makes you responsible for personal data, and insurers increasingly ask for EDR and monitoring.",
   },
 ];
 
 const services = [
   {
-    Icon: Shield,
-    title: "Firewall & network security",
-    body: "A Sophos firewall that blocks threats, filters dangerous websites and keeps your network separate from guests.",
-  },
-  {
-    Icon: Wifi,
-    title: "Business Wi-Fi & cabling",
-    body: "Reliable coverage across the whole office, separate staff and guest networks, and tidy switching and cabling.",
-  },
-  {
-    Icon: Lock,
-    title: "Secure remote access",
-    body: "VPN access so staff can work from home or a second branch safely, without exposing your office systems.",
+    Icon: Monitor,
+    title: "Endpoint protection (EDR)",
+    body: "Cynet's all-in-one platform on every PC, laptop and server, managed from one console.",
   },
   {
     Icon: Pulse,
-    title: "24/7 monitoring & updates",
-    body: "We watch your network remotely, apply security updates after hours and get alerted the moment something goes down.",
+    title: "24/7 security operations centre",
+    body: "Security analysts monitor threats around the clock and respond to them, including at night and over weekends.",
   },
   {
-    Icon: Monitor,
-    title: "Device protection",
-    body: "Managed antivirus and ransomware protection on every laptop and PC, all visible from one console.",
+    Icon: Shield,
+    title: "Automatic threat response",
+    body: "Infected devices are isolated and malicious files stopped before they can spread across your network.",
+  },
+  {
+    Icon: Report,
+    title: "Monthly security report",
+    body: "A plain-language summary of threats blocked and risks to fix, ready to share with management.",
+  },
+  {
+    Icon: Lock,
+    title: "Quick, low-disruption onboarding",
+    body: "A lightweight agent on your existing devices. No new hardware, and your team keeps working.",
   },
   {
     Icon: Headset,
-    title: "Support when you need it",
-    body: "One number to call or WhatsApp. Remote fixes first, and an on-site visit when it's needed.",
+    title: "Local, hands-on support",
+    body: "A South African contact who understands your environment. Call or WhatsApp, not a ticket queue.",
   },
 ];
 
 const steps = [
   {
-    title: "Free network check",
-    body: "We look at your current setup, internet line and devices, and tell you honestly what needs fixing.",
+    title: "Free security check-up",
+    body: "30 minutes, remote. We review your backups, MFA, device protection and alert monitoring, and give you your top 3 risks and how to fix them.",
   },
   {
-    title: "Clear, fixed quote",
-    body: "One setup price and one monthly fee, in writing. No surprises on the invoice.",
+    title: "Clear quote, per device",
+    body: "One price per device per month, based on the plan you choose. In writing, with no surprises.",
   },
   {
-    title: "Install with minimal downtime",
-    body: "We set everything up, usually after hours, and hand over a simple document with all your access details.",
+    title: "Onboarding",
+    body: "We deploy protection across your PCs, laptops and servers, usually without disrupting work.",
   },
   {
-    title: "We manage it monthly",
-    body: "Monitoring, updates and support are covered, and you get a short monthly report on your network's health.",
+    title: "24/7 protection",
+    body: "Monitoring and threat response around the clock, and a monthly report on your security.",
   },
 ];
 
 const sectors = [
-  "Medical & dental practices",
+  "Manufacturers & distributors",
+  "Multi-site businesses",
   "Accountants & law firms",
-  "Estate agents",
-  "Small offices & studios",
-  "Warehouses & workshops",
-  "Multi-branch businesses",
+  "Medical & dental practices",
+  "Financial advisers",
+  "Businesses with a small IT team",
 ];
 
 const faqs = [
   {
-    q: "Do I have to buy new hardware?",
-    a: "Usually you'll need a business firewall. Everything else we reuse where it's safe to. You can pay for hardware upfront or spread it over your plan.",
+    q: "Do I need new hardware?",
+    a: "No. Protection runs as a lightweight agent on your existing PCs, laptops and servers, including cloud servers.",
   },
   {
-    q: "Do you work with my current internet provider?",
-    a: "Yes. We work with any fibre or LTE line, and can add a second line as automatic backup.",
+    q: "Will this replace our IT team or IT provider?",
+    a: "No. We focus only on security. Your IT team or provider keeps running your IT, and we work alongside them.",
   },
   {
-    q: "What about load-shedding?",
-    a: "We can size a small UPS for your network equipment so the internet stays up, and the network recovers cleanly when power returns.",
+    q: "What happens if an attack starts at 2am?",
+    a: "The security operations centre monitors around the clock. Threats are contained automatically, for example by isolating the affected device, and we contact you with what happened and what to do next.",
   },
   {
     q: "What if I want to leave?",
-    a: "After the minimum term you can cancel with [30] days' notice. Everything is in your name, and we hand over all access and documentation.",
+    a: "After the minimum term you can cancel with 30 days' notice. We remove the agents cleanly and hand over your reports and documentation.",
   },
 ];
 
@@ -121,34 +120,34 @@ export default function Home() {
           <div className="hero-copy">
             <p className="hero-eyebrow">
               <span className="dot" />
-              Managed IT &amp; network security · {site.city}, South Africa
+              Managed cybersecurity · {site.area}
             </p>
-            <h1>Your office network, secured and looked after. One monthly fee.</h1>
+            <h1>24/7 ransomware protection, without hiring a security team.</h1>
             <p className="hero-sub">
-              Avenlume installs and manages business-grade firewalls, Wi-Fi and secure remote access for
-              small businesses, so outages, slow internet and cyber threats stop being your problem.
+              Avenlume protects your PCs, laptops and servers with managed detection and response. You keep
+              running your business and your IT. We make sure someone is watching for attacks, day and night.
             </p>
             <div className="hero-actions">
               <HashLink href="#contact" className="btn btn-primary">
-                Book a free network check
+                Book a free security check-up
               </HashLink>
               <HashLink href="#plans" className="btn btn-ghost-dark">
-                See monthly plans
+                See our plans
               </HashLink>
             </div>
-            <p className="hero-note">Free 30-minute on-site or remote check. No obligation.</p>
+            <p className="hero-note">Free 30-minute remote check-up. No obligation.</p>
           </div>
 
-          <div className="status" aria-label="Example of the network health view we monitor">
+          <div className="status" aria-label="Example of the security view we monitor">
             <div className="status-head">
-              <strong>Your office · Network health</strong>
+              <strong>Your business · Security status</strong>
               <span>Example view</span>
             </div>
             <ul className="status-list">
               <li className="status-row">
                 <span>
-                  <ShieldPlain size={18} color="#C9D2E3" />
-                  Firewall
+                  <Monitor size={18} color="#C9D2E3" />
+                  PCs &amp; laptops
                 </span>
                 <span className="status-ok">
                   <span className="dot" style={{ background: "#34D399" }} />
@@ -157,37 +156,37 @@ export default function Home() {
               </li>
               <li className="status-row">
                 <span>
-                  <Wifi size={18} color="#C9D2E3" />
-                  Wi-Fi · staff &amp; guest
+                  <ShieldPlain size={18} color="#C9D2E3" />
+                  Servers
                 </span>
                 <span className="status-ok">
                   <span className="dot" style={{ background: "#34D399" }} />
-                  Online
+                  Protected
                 </span>
               </li>
               <li className="status-row">
                 <span>
-                  <Lock size={18} color="#C9D2E3" />
-                  Remote access (VPN)
+                  <Moon size={18} color="#C9D2E3" />
+                  24/7 SOC monitoring
                 </span>
                 <span className="status-ok">
                   <span className="dot" style={{ background: "#34D399" }} />
-                  Secure
+                  Watching
                 </span>
               </li>
               <li className="status-row">
                 <span>
-                  <Refresh size={18} color="#C9D2E3" />
-                  Firmware &amp; updates
+                  <Shield size={18} color="#C9D2E3" />
+                  Suspicious file, 02:14
                 </span>
                 <span className="status-warn">
                   <span className="dot" style={{ background: "#F5B83D" }} />
-                  Scheduled tonight
+                  Quarantined
                 </span>
               </li>
             </ul>
             <p className="status-foot">
-              We watch this for you 24/7 and fix issues, often before you notice them.
+              Threats are contained automatically, and we follow up with you in plain language.
             </p>
           </div>
         </div>
@@ -197,10 +196,10 @@ export default function Home() {
       <section className="trust" aria-label="Why Avenlume">
         <ul>
           {[
-            "Business-grade Sophos security",
-            "Fixed monthly pricing",
+            "24/7 security operations centre",
+            "Automatic threat response",
             "Local, South African support",
-            "POPIA-aware setup",
+            "POPIA-aware",
           ].map((t) => (
             <li key={t}>
               <Check size={20} color="var(--accent)" />
@@ -215,7 +214,7 @@ export default function Home() {
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">Sound familiar?</p>
-            <h2>Most small offices run on a home router and hope.</h2>
+            <h2>Most businesses have antivirus. Few have anyone watching.</h2>
           </div>
           <div className="cards">
             {problems.map((p) => (
@@ -232,8 +231,8 @@ export default function Home() {
       <section id="services" className="section" style={{ paddingTop: 64 }}>
         <div className="container">
           <div className="section-head">
-            <p className="eyebrow">What we manage</p>
-            <h2>Everything between your internet line and your team&apos;s devices.</h2>
+            <p className="eyebrow">What you get</p>
+            <h2>Managed detection and response, powered by Cynet.</h2>
           </div>
           <div className="cards">
             {services.map(({ Icon, title, body }) => (
@@ -254,7 +253,7 @@ export default function Home() {
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">How it works</p>
-            <h2>From messy to managed in four steps.</h2>
+            <h2>Protected in four steps.</h2>
           </div>
           <ol className="steps">
             {steps.map((s, i) => (
@@ -272,24 +271,20 @@ export default function Home() {
       <section id="plans" className="section">
         <div className="container">
           <div className="section-head">
-            <p className="eyebrow">Monthly plans</p>
-            <h2>Simple plans for offices of 5 to 30 people.</h2>
+            <p className="eyebrow">Plans</p>
+            <h2>Simple plans, priced per device.</h2>
             <p className="lead">
-              Every plan includes a once-off setup. Hardware can be bought outright or spread over your plan.
+              You pay a monthly fee for each PC, laptop and server we protect. No hardware to buy.
             </p>
           </div>
           <div className="plans">
             {plans.map((p) => (
               <div className={`plan${p.featured ? " featured" : ""}`} key={p.name}>
-                {p.featured && <span className="badge">Most popular</span>}
+                {p.featured && <span className="badge">Recommended</span>}
                 <div>
                   <h3>{p.name}</h3>
                   <p className="plan-blurb">{p.blurb}</p>
                 </div>
-                <p className="plan-price">
-                  <strong>{p.price}</strong>
-                  <span>/ month</span>
-                </p>
                 <ul>
                   {p.features.map((f) => (
                     <li className="check-item" key={f}>
@@ -313,7 +308,7 @@ export default function Home() {
         <div className="container split">
           <div className="section-head" style={{ marginBottom: 0 }}>
             <p className="eyebrow">Who we help</p>
-            <h2>Built for small teams without an IT department.</h2>
+            <h2>Built for businesses without a security team.</h2>
           </div>
           <ul className="chips">
             {sectors.map((s) => (
@@ -326,19 +321,14 @@ export default function Home() {
       {/* ABOUT */}
       <section id="about" className="section">
         <div className="container about">
-          {/* Replace this placeholder with <Image src="/ashley.jpg" ... /> once you have a photo */}
-          {/* <div className="about-photo" role="img" aria-label="Photo placeholder">
-            [Your photo – on site with a rack or firewall works well]
-          </div> */}
           <div className="about-copy">
             <p className="eyebrow">About Avenlume</p>
-            <h2 className="h2">You deal directly with the person who builds your network.</h2>
+            <h2 className="h2">Security run by people who know infrastructure.</h2>
             <p className="lead">
-              Avenlume is a small, hands-on team with real-world experience in enterprise firewalls, VPNs and network design. We stay small on purpose: you deal directly with the engineer who designed and installed your network, someone who knows your setup and picks up the phone, not a call centre.
+              Avenlume is a small, hands-on team with real-world experience running enterprise networks, servers and multi-site infrastructure. We know what downtime costs and how small IT teams work. You deal directly with the engineer who set up your protection, someone who knows your environment and picks up the phone, not a call centre.
             </p>
             <ul>
               {[
-                // "[Sophos Firewall certified – add once complete]",
                 `Registered South African company: ${site.legalName}`,
                 "Your accounts and passwords stay in your name, always",
               ].map((t) => (
@@ -347,9 +337,6 @@ export default function Home() {
                   {t}
                 </li>
               ))}
-                <li className="trust-badge">
-              <img src="/sophos-msp-partner-sm.png" width={70} height={70} alt="Sophos MSP Partner" />
-              </li>
             </ul>
           </div>
         </div>
@@ -379,8 +366,8 @@ export default function Home() {
       <section id="contact" className="section section-dark">
         <div className="container contact">
           <div className="contact-copy">
-            <h2>Book your free network check.</h2>
-            <p>Tell us a bit about your office and we&apos;ll get back to you within one business day.</p>
+            <h2>Book your free security check-up.</h2>
+            <p>Tell us a bit about your business and we&apos;ll get back to you within one business day.</p>
             <ul className="contact-lines">
               <li>
                 <a href={`mailto:${site.email}`}>
@@ -403,12 +390,6 @@ export default function Home() {
                   <Phone size={20} />
                   WhatsApp us
                 </a>
-              </li>
-              <li>
-                <span>
-                  {/* <Pin size={20} /> */}
-                  {/* Serving {site.area} */}
-                </span>
               </li>
             </ul>
           </div>

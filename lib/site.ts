@@ -11,63 +11,47 @@ export const site = {
   privacyEmail: "privacy@avenlume.com",
   phoneDisplay: "079 298 6449",
   phoneHref: "+27792986449", // digits only, used for tel: and WhatsApp links
-  area: "Eastern Cape",
-  city: "Graaff-Reinet",
-  address: "24 Ziervogel Street, Adendorp, Graaff-Reinet, 6282",
+  area: "South Africa", // shown on the site; the legal pages in content/ carry the full address
   // vatStatus: "Not VAT-registered",
-  tagline: "Managed network & security for small businesses in South Africa.",
+  tagline: "Managed cybersecurity for South African businesses.",
   description:
-    "Avenlume installs and manages business-grade firewalls, Wi-Fi and secure remote access for small businesses in South Africa – for one monthly fee.",
+    "Avenlume protects South African businesses from ransomware and cyber attacks with 24/7 managed detection and response, powered by Cynet.",
 };
 
 export type Plan = {
   name: string;
   blurb: string;
-  price: string;
   features: string[];
   featured?: boolean;
 };
 
+// Plans are priced per device (PCs, laptops and servers), so no prices are shown.
+// Adjust the features to match the Cynet tiers you sell.
 export const plans: Plan[] = [
   {
-    name: "Essentials",
-    blurb: "Secure the network and keep it running.",
-    price: "R3 500",
+    name: "Protect",
+    blurb: "24/7 protection for every device.",
     features: [
-      "Sophos firewall + security licence",
-      "24/7 monitoring and alerts",
-      "Firmware and security updates",
+      "Cynet endpoint protection (EDR) on every PC, laptop and server",
+      "24/7 monitoring by a security operations centre (SOC)",
+      "Automatic response: infected devices isolated, threats stopped",
+      "Monthly security report",
       "Remote support, business hours",
-      "Remote only",
     ],
   },
   {
-    name: "Standard",
-    blurb: "The whole office network, managed.",
-    price: "R6 500",
+    name: "Protect Plus",
+    blurb: "For businesses that can't afford an incident.",
     featured: true,
     features: [
-      "Everything in Essentials",
-      "Managed Wi-Fi and switching",
-      "Secure VPN for remote staff",
-      "Device protection on every PC",
-      "2 on-site hours per month",
-    ],
-  },
-  {
-    name: "Premium",
-    blurb: "For offices that can't afford downtime.",
-    price: "R10 500",
-    features: [
-      "Everything in Standard",
-      "Cloud backup of key data",
-      "Backup internet failover",
-      "Priority response, after-hours for outages",
-      "Quarterly security review",
-      "4 on-site hours per month",
+      "Everything in Protect",
+      "Priority incident response, including after hours",
+      "Quarterly security review with management",
+      "Incident reports for insurers and POPIA records",
+      "Help completing cyber-insurance questionnaires",
     ],
   },
 ];
 
 export const planFootnote =
-  "Prices exclude hardware and once-off setup.";
+  "Pricing depends on the number of devices and the plan you choose. Book a free check-up for a quote.";

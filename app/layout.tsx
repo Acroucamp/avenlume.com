@@ -11,12 +11,12 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Avenlume – Managed network & security for small business",
+    default: "Avenlume – Managed cybersecurity for South African businesses",
     template: "%s | Avenlume",
   },
   description: site.description,
   openGraph: {
-    title: "Avenlume – Managed network & security for small business",
+    title: "Avenlume – Managed cybersecurity for South African businesses",
     description: site.description,
     url: site.url,
     siteName: "Avenlume",
