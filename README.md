@@ -1,6 +1,6 @@
 # Avenlume website
 
-Next.js (App Router) site for Avenlume – managed network & security.
+Next.js (App Router) site for Avenlume – managed cybersecurity (MSSP), starting with Cynet.
 
 ## Run it locally
 
@@ -13,10 +13,10 @@ Open http://localhost:3000.
 
 ## Before you go live
 
-1. **Fill in your details** in `lib/site.ts`: registration number, surname, phone, area, plan prices. Anything in `[square brackets]` is a placeholder.
+1. **Fill in your details** in `lib/site.ts`: registration number, phone, area and plan features. Plans are priced per device, so no prices are shown on the site. Anything in `[square brackets]` is a placeholder.
 2. **Legal pages** are plain markdown in `content/` (`privacy.md`, `paia.md`, `terms.md`). Fill in the brackets there too, and check the PAIA fees against the current regulations.
 3. **Your photo:** put it in `public/` (e.g. `public/ashley.jpg`) and replace the placeholder in the About section of `app/page.tsx`.
-4. **Sophos partner badge:** once approved, add it to the trust strip in `app/page.tsx`.
+4. **Cynet partner badge:** once your partner agreement is signed and Cynet's brand guidelines allow it, add the badge to the About section in `app/page.tsx`.
 
 ## Contact form email
 
@@ -45,7 +45,7 @@ Any host that runs Node.js 20+ also works: `npm run build && npm start`.
 
 | What | File |
 | --- | --- |
-| Business details, plans and prices | `lib/site.ts` |
+| Business details and plans | `lib/site.ts` |
 | Homepage sections and copy | `app/page.tsx` |
 | Colours, spacing, layout | `app/globals.css` (variables at the top) |
 | Header / footer | `components/Header.tsx`, `components/Footer.tsx` |

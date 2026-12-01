@@ -10,7 +10,7 @@
 | --- | --- |
 | Name | Avenlume (Pty) Ltd |
 | Registration number | [2025/689594/07] |
-| Nature of business | Managed IT, network and security services |
+| Nature of business | Managed cybersecurity services |
 | Physical address | 24 Ziervogel Street, Adendorp, Graaff-Reinet, 6282 |
 | Postal address | 24 Ziervogel Street, Adendorp, Graaff-Reinet, 6282 |
 | Email | privacy@avenlume.com |
@@ -42,20 +42,20 @@ The Information Regulator has published a Guide on how to use PAIA and POPIA, as
 | --- | --- |
 | Company records | Memorandum of Incorporation, CIPC documents, share and beneficial ownership registers, director resolutions |
 | Financial and tax | Financial statements, tax returns and SARS correspondence, invoices, accounting records |
-| Clients | Service agreements, SLAs, quotes, correspondence, network documentation |
+| Clients | Service agreements, SLAs, quotes, correspondence, security reports |
 | Suppliers and contractors | Contracts, invoices, distributor and vendor agreements |
-| Technical | Network configurations, security policies and credentials. These are confidential, and mostly belong to our clients |
+| Technical | Security configurations, policies and credentials. These are confidential, and mostly belong to our clients |
 
 Records kept under other laws include those required by the Companies Act 71 of 2008, the Income Tax Act 58 of 1962, the Tax Administration Act 28 of 2011, the Value-Added Tax Act 89 of 1991, the Electronic Communications and Transactions Act 25 of 2002 and POPIA.
 
 ## 5. Processing of personal information (POPIA)
 
-**Purposes:** to provide managed IT, network and security services, to communicate with clients and prospective clients, to invoice and keep financial records, to meet our legal obligations, and to keep our systems secure.
+**Purposes:** to provide managed cybersecurity services, to communicate with clients and prospective clients, to invoice and keep financial records, to meet our legal obligations, and to keep our systems secure.
 
 | Category of data subject | Personal information processed |
 | --- | --- |
 | Clients and prospective clients (and their contact persons) | Names, contact details, company details, registration and VAT numbers, correspondence |
-| Client staff and users (processed as operator for clients) | User names, device details and network activity logs, as needed to manage and secure the client's network |
+| Client staff and users (processed as operator for clients) | User names, device details and security event logs, as needed to protect and monitor the client's devices |
 | Suppliers and contractors | Names, contact details, banking details, contracts |
 | Website visitors | Contact form submissions, IP addresses |
 

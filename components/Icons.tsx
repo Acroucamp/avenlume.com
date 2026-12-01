@@ -71,6 +71,18 @@ export const Refresh = (p: P) => (
     <path d="M21 4v5h-5" />
   </Base>
 );
+export const Report = (p: P) => (
+  <Base {...p}>
+    <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+    <path d="M14 3v5h5" />
+    <path d="M9 13h6M9 17h4" />
+  </Base>
+);
+export const Moon = (p: P) => (
+  <Base {...p}>
+    <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+  </Base>
+);
 export const Check = (p: P) => (
   <Base strokeWidth={2} {...p}>
     <path d="M20 6L9 17l-5-5" />
