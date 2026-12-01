@@ -11,18 +11,23 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Avenlume – Managed cybersecurity for South African businesses",
+    default: "Managed Cybersecurity & Ransomware Protection in South Africa | Avenlume",
     template: "%s | Avenlume",
   },
   description: site.description,
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Avenlume – Managed cybersecurity for South African businesses",
+    title: "Managed Cybersecurity & Ransomware Protection in South Africa | Avenlume",
     description: site.description,
-    url: site.url,
+    url: "/",
     siteName: "Avenlume",
     locale: "en_ZA",
     type: "website",
-    images: [{ url: "/avenlume-app-icon-512.png", width: 512, height: 512 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Managed Cybersecurity & Ransomware Protection in South Africa | Avenlume",
+    description: site.description,
   },
 };
 
